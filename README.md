@@ -4,13 +4,13 @@ A machine learning project based on Kaggle's House Prices dataset.
 
 ## 📌 Project Goal
 
-Predict house sale prices using regression models while learning the complete machine learning workflow from data exploration to model deployment.
+Predict house sale prices using regression models while learning the complete machine learning workflow from data exploration to model optimization.
 
 ## 📂 Project Structure
 
 - `01_EDA.ipynb` – Exploratory Data Analysis
 - `02_Data_Preprocessing.ipynb` – Data Cleaning & Feature Engineering
-- `03_Baseline_Model.ipynb` – Baseline Regression Models
+- `03_Baseline_Model.ipynb` – Baseline Regression Model
 - `04_Model_Comparison.ipynb` – Comparing Multiple Models
 - `05_Hyperparameter_Tuning.ipynb` – Model Optimization
 - `06_Final_Submission.ipynb` – Kaggle Submission
@@ -18,7 +18,7 @@ Predict house sale prices using regression models while learning the complete ma
 ## ✅ Progress
 
 - [x] Exploratory Data Analysis
-- [ ] Data Preprocessing
+- [x] Data Preprocessing
 - [ ] Baseline Model
 - [ ] Model Comparison
 - [ ] Hyperparameter Tuning
@@ -30,12 +30,26 @@ Predict house sale prices using regression models while learning the complete ma
 - Investigated missing values
 - Analyzed numerical and categorical features
 - Studied feature correlations
-- Visualized the target variable
+- Visualized the target variable distribution
 - Identified important predictors such as:
   - OverallQual
   - GrLivArea
   - GarageCars
 - Investigated outliers and neighborhood effects
+
+## 🛠️ Data Preprocessing Highlights
+
+- Removed unnecessary features (`Id`)
+- Checked for duplicate records
+- Handled missing values using:
+  - Median
+  - Mode
+  - Zero imputation
+  - `"None"` for missing categorical features
+- Applied one-hot encoding to categorical variables
+- Combined train and test datasets before encoding to maintain consistent feature columns
+- Split the processed data back into training and test sets
+- Produced a clean dataset with **302 engineered features** ready for modeling
 
 ## 📚 Libraries Used
 
@@ -43,4 +57,8 @@ Predict house sale prices using regression models while learning the complete ma
 - NumPy
 - Matplotlib
 - Seaborn
-- Scikit-learn *(coming in later notebooks)*
+- Scikit-learn *(used from Notebook 3 onwards)*
+
+## 🚀 Next Step
+
+Train a baseline regression model and evaluate its performance before experimenting with more advanced algorithms.
