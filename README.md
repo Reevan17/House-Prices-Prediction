@@ -19,7 +19,7 @@ Predict house sale prices using regression models while learning the complete ma
 
 - [x] Exploratory Data Analysis
 - [x] Data Preprocessing
-- [ ] Baseline Model
+- [x] Baseline Model
 - [ ] Model Comparison
 - [ ] Hyperparameter Tuning
 - [ ] Final Submission
@@ -50,6 +50,12 @@ Predict house sale prices using regression models while learning the complete ma
 - Combined train and test datasets before encoding to maintain consistent feature columns
 - Split the processed data back into training and test sets
 - Produced a clean dataset with **302 engineered features** ready for modeling
+
+## 📈 Baseline Model Results
+
+- Trained a Linear Regression model
+- Evaluated using MAE, MSE, RMSE, and R² Score
+- Generated the first Kaggle submission
 
 ## 📚 Libraries Used
 
