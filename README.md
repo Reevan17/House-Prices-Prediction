@@ -1,6 +1,6 @@
 # 🏠 House Prices Prediction
 
-A machine learning project based on Kaggle's **House Prices: Advanced Regression Techniques** competition on Kaggle.
+A machine learning project based on Kaggle's **House Prices: Advanced Regression Techniques** competition.
 
 ## 📌 Project Goal
 
@@ -21,7 +21,7 @@ Predict house sale prices using regression models while learning the complete ma
 * [x] Data Preprocessing
 * [x] Baseline Model
 * [x] Model Comparison
-* [ ] Hyperparameter Tuning
+* [x] Hyperparameter Tuning
 * [ ] Final Submission
 
 ## 📊 Exploratory Data Analysis Highlights
@@ -53,7 +53,7 @@ Predict house sale prices using regression models while learning the complete ma
 * Split the processed dataset back into training and test sets
 * Produced a clean dataset with **302 engineered features** ready for modelling
 
-## 📈 Baseline Model Results
+## 📈 Baseline Model
 
 * Trained a **Linear Regression** model
 * Evaluated using:
@@ -63,7 +63,7 @@ Predict house sale prices using regression models while learning the complete ma
   * RMSE
   * R² Score
 * Generated the first Kaggle submission
-* **Kaggle Score (Linear Regression): 0.19446**
+* **Kaggle Score:** **0.19446**
 
 ## ⚖️ Model Comparison
 
@@ -75,11 +75,32 @@ Compared multiple regression algorithms using the same train/validation split.
 | Decision Tree Regressor     |     43,357.99 |     0.755 |
 | **Random Forest Regressor** | **28,713.83** | **0.893** |
 
-### 🏆 Best Model
+### 🏆 Selected Model
 
 * **Random Forest Regressor**
+* Validation RMSE: **28,713.83**
 * Kaggle Score: **0.14709**
-* Selected for hyperparameter tuning in the next notebook.
+
+## 🎯 Hyperparameter Tuning
+
+Optimized the Random Forest model using **RandomizedSearchCV** with **5-fold Cross Validation**.
+
+### Tuned Hyperparameters
+
+* `n_estimators = 300`
+* `max_depth = 20`
+* `min_samples_split = 5`
+* `min_samples_leaf = 1`
+
+### Results
+
+| Model                     | Kaggle Score |
+| ------------------------- | -----------: |
+| Linear Regression         |      0.19446 |
+| Random Forest (Default)   |      0.14709 |
+| **Random Forest (Tuned)** |  **0.14633** |
+
+The tuned Random Forest achieved the best Kaggle score and was selected as the final model.
 
 ## 📚 Libraries Used
 
@@ -91,7 +112,7 @@ Compared multiple regression algorithms using the same train/validation split.
 
 ## 🚀 Upcoming Work
 
-* Tune Random Forest hyperparameters
-* Improve Kaggle leaderboard score
-* Generate the final optimized submission
-* Compare tuned and untuned model performance
+* Train the final model on the complete training dataset
+* Generate the final Kaggle submission
+* Document project conclusions and key learnings
+* Finalize the repository for GitHub portfolio
